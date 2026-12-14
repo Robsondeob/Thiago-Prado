@@ -1,0 +1,15 @@
+const button=document.querySelector('.menubtn'),menu=document.querySelector('#menu');
+button.addEventListener('click',()=>button.setAttribute('aria-expanded',String(menu.classList.toggle('open'))));
+const dialog=document.querySelector('#zoom'),zimage=document.querySelector('#zoom-image'),ztitle=document.querySelector('#zoom-title');
+const cards=[...document.querySelectorAll('[data-zoom]')],previous=document.querySelector('#zoom-prev'), next=document.querySelector('#zoom-next'), close=document.querySelector('#zoom-close');
+let chosen=0;
+const render=()=>{const card=cards[chosen];if(!card)return;zimage.src=card.dataset.zoom;zimage.alt=card.dataset.name;ztitle.textContent=card.dataset.name;previous.disabled=chosen===0;next.disabled=chosen===cards.length-1};
+cards.forEach((card,n)=>card.addEventListener('click',()=>{chosen=n;render();dialog.showModal();close.focus()}));
+const step=n=>{const i=chosen+n;if(i>=0&&i<cards.length){chosen=i;render()}};
+previous.addEventListener('click',()=>step(-1));next.addEventListener('click',()=>step(1));close.addEventListener('click',()=>dialog.close());
+dialog.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();step(e.key==='ArrowLeft'?-1:1)}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.classList.contains('open')){menu.classList.remove('open');button.setAttribute('aria-expanded','false');button.focus()}});
+dialog.addEventListener('close',()=>cards[chosen]?.focus());
+document.querySelectorAll('.player').forEach(el=>el.querySelector('button').addEventListener('click',()=>{const frame=document.createElement('iframe');frame.title=el.dataset.title;frame.src=el.dataset.embed+'?autoplay=1';frame.allow='autoplay; fullscreen; picture-in-picture';frame.allowFullscreen=true;el.replaceChildren(frame);frame.focus()}));
+const bar=document.querySelector('.progress'),reduced=matchMedia('(prefers-reduced-motion: reduce)');let busy=false;
+window.addEventListener('scroll',()=>{if(busy)return;busy=true;requestAnimationFrame(()=>{if(!reduced.matches)bar.style.transform='scaleX('+scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)+')';busy=false})},{passive:true});

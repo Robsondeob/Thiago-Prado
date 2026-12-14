@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Thiago Prado: artes visuais, cinema e escrita</title>
+<meta name="description" content="O trabalho de Thiago Prado em artes visuais, cinema e literatura. Explore obras, exposições, filmes e livros.">
+<link rel="icon" href="marca.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script defer src="galeria-dados.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#principal">Ir para o conteúdo</a>
+<div class="progress" aria-hidden="true"></div>
+<header class="top shell" id="topo">
+ <a class="wordmark" href="#topo" aria-label="Thiago Prado, início">Thiago <span>Prado</span></a>
+ <button class="menubtn" type="button" aria-controls="menu" aria-expanded="false">Menu</button>
+ <nav id="menu" aria-label="Navegação principal">
+  <a href="#obras">Obras</a><a href="#cinema">Cinema</a><a href="#livros">Livros</a><a href="#artista">Artista</a><a class="nav-contact" href="#contato">Contato</a>
+ </nav>
+</header>
+<main id="principal">
+<section class="hero shell" aria-labelledby="nome">
+ <div class="hero-copy">
+  <p class="eyebrow hero-kicker">Pintura · Fotografia · Cinema · Livros</p>
+  <h1 id="nome">Thiago<br>Prado</h1>
+  <p class="hero-desc">Pintura, fotografia, cinema e livros. A cidade, seus vestígios e as imagens que passam despercebidas.</p>
+  <a class="button" href="#obras">Explorar o acervo</a>
+ </div>
+ <div class="hero-visual">
+  <figure class="hero-portrait">
+   <div class="portrait-frame"><img src="media/sobre-0.webp" width="1200" height="1600" alt="Retrato em preto e branco de Thiago Prado, de perfil sob um arco de concreto" fetchpriority="high"></div>
+   <figcaption>Thiago Prado · Acervo do artista</figcaption>
+  </figure>
+  <figure class="cover hero-selection" aria-label="Obras em destaque">
+   <div class="cover-image" id="cover-image">
+    <img src="media/digital-12.webp" alt="Obra The Eye, de Thiago Prado">
+   </div>
+   <figcaption><span aria-live="polite"><em id="cover-title">The Eye</em><small id="cover-category">Arte digital</small></span><div class="cover-controls"><button type="button" id="cover-back" aria-label="Obra anterior">−</button><button type="button" id="cover-next" aria-label="Próxima obra">+</button></div></figcaption>
+  </figure>
+ </div>
+</section>
+<div class="strip" aria-hidden="true"><div>pintura <b>·</b> fotografia <b>·</b> arte digital <b>·</b> cinema <b>·</b> literatura <b>·</b> pintura <b>·</b> fotografia <b>·</b> arte digital <b>·</b> cinema <b>·</b> literatura <b>·</b>&nbsp;</div></div>
+
+<section class="section shell" id="obras" aria-labelledby="obras-titulo">
+ <div class="section-head reveal"><div><p class="eyebrow">Artes visuais</p><h2 id="obras-titulo">Obras &amp; séries</h2></div><p>Da pintura à montagem digital, passando pelo registro da rua e pelos objetos de comunicação que já perderam seu lugar.</p></div>
+ <div class="filters" aria-label="Filtrar obras">
+  <button class="filter" data-gallery="destaques" aria-pressed="true">Destaques</button>
+  <button class="filter" data-gallery="pinturas" aria-pressed="false">Pintura</button>
+  <button class="filter" data-gallery="digital" aria-pressed="false">Arte digital</button>
+  <button class="filter" data-gallery="skandinavia" aria-pressed="false">Check-in</button>
+  <button class="filter" data-gallery="chamada" aria-pressed="false">Chamada em caminhada</button>
+  <button class="filter" data-gallery="fotografia" aria-pressed="false">Fotografia</button>
+ </div>
+ <p class="gallery-summary" id="gallery-summary">Uma seleção de obras e séries do acervo.</p>
+ <div id="gallery" class="gallery" aria-live="polite"></div>
+ <div class="gallery-end"><button type="button" id="show-more" class="button outline" hidden>Ver mais obras</button><a class="textlink" href="acervo/index.html">Abrir acervo completo</a></div>
+</section>
+
+<section class="features shell" aria-labelledby="expo-titulo">
+ <div class="section-head reveal"><div><p class="eyebrow">Exposições em foco</p><h2 id="expo-titulo">Em trânsito</h2></div><p>Duas séries, dois modos de olhar para aquilo que circula entre nós.</p></div>
+ <article class="feature reveal">
+  <a class="feature-img" href="acervo/skandinavia/index.html"><img src="media/skandinavia-5.webp" alt="Fotografia da série Check-in – Skandinavia" loading="lazy"></a>
+  <div><p class="eyebrow">Série fotográfica</p><h3>Check-in<br><i>Skandinavia</i></h3><p>Uma viagem em fotografias. Entre ruas, passagens e encontros, as imagens formam um mapa pessoal do deslocamento.</p><button type="button" class="textlink series-link" data-jump="skandinavia">Ver fotografias da série</button></div>
+ </article>
+ <article class="feature feature-alt reveal">
+  <a class="feature-img" href="acervo/chamada/index.html"><img src="media/chamada-0.webp" alt="Objeto da exposição Chamada em caminhada" loading="lazy"></a>
+  <div><p class="eyebrow">Objetos e instalação</p><h3>Chamada em<br><i>caminhada</i></h3><p>Objetos e vestígios da comunicação põem em questão o que se ganha e o que se descarta quando a tecnologia avança.</p><button type="button" class="textlink series-link" data-jump="chamada">Ver objetos da série</button></div>
+ </article>
+</section>
+
+<section class="cinema" id="cinema" aria-labelledby="cinema-titulo">
+ <div class="shell section">
+  <div class="section-head reveal"><div><p class="eyebrow">Audiovisual</p><h2 id="cinema-titulo">Cinema</h2></div><p>Documentário, ficção e experimentação. Do ateliê de Nisete Sampaio à cultura da imagem na televisão e nas redes.</p></div>
+  <div class="film-feature reveal"><button type="button" class="film-still" data-film="nisete" aria-label="Assistir ao trailer de Olhar Nisete Sampaio"><img src="media/nisete-poster.jpg" alt="" loading="lazy"><span class="play">Assistir ao trailer</span></button>
+   <div class="film-copy"><p class="eyebrow">Documentário · 2016</p><h3>Olhar Nisete<br>Sampaio</h3><p>Thiago volta a atenção para o ateliê da artista que o iniciou na pintura. O documentário recebeu reconhecimento em festivais no Chile e nos Estados Unidos.</p><div class="film-links"><a class="textlink" href="cinema/olhar-nisete-sampaio/index.html">Ficha e filme</a></div></div>
+  </div>
+  <div class="film-index" id="film-index"></div>
+ </div>
+</section>
+
+<section class="section shell" id="livros" aria-labelledby="livros-titulo">
+ <div class="section-head reveal"><div><p class="eyebrow">Literatura</p><h2 id="livros-titulo">Livros</h2></div><p>Romance epistolar, diário e ficção. Três livros e uma participação em coletânea.</p></div>
+ <div class="books book-shelf"><article class="book reveal"><a class="book-visual" aria-label="Sobre Amanhã" href="livros/amanha/index.html"><span class="book-typeset" aria-hidden="true"><span>Editora Patuá</span><b>Amanhã</b><i>ou fé pra enfrentar esses FDP</i></span></a><div><p class="eyebrow">Editora Patuá</p><h3>Amanhã</h3><p>Neste romance epistolar, Thiago Prado escreve sobre memória, afetos e política a partir das contradições do cotidiano brasileiro.</p><a class="textlink" href="livros/amanha/index.html">Sobre o livro</a></div></article><article class="book reveal"><a class="book-visual" aria-label="Sobre Mal Secreto" href="livros/mal-secreto/index.html"><img src="media/mal-secreto-0.webp" alt="Material de divulgação de Mal Secreto" loading="lazy"></a><div><p class="eyebrow">Editora Labrador · 2023</p><h3>Mal Secreto</h3><p>Lançado na FLIP, em Paraty, Mal Secreto é o primeiro livro de Thiago Prado. No diário, o artista passa da memória ao presente e leva para a escrita encontros, amores, leituras e referências das artes visuais, do cinema e da música.</p><a class="textlink" href="livros/mal-secreto/index.html">Sobre o livro</a></div></article><article class="book reveal"><a class="book-visual" aria-label="Sobre Que será, será" href="livros/que-sera-sera/index.html"><img src="media/que-sera-0.webp" alt="Material de divulgação de Que será, será" loading="lazy"></a><div><p class="eyebrow">Ópera Editorial · 2025</p><h3>Que será, será</h3><p>Depois de Mal Secreto, Thiago volta à escrita íntima. Que será, será atravessa a ficção e o diário, deixando aparecer, entre as experiências narradas, as leituras e as vozes que acompanham o autor.</p><a class="textlink" href="livros/que-sera-sera/index.html">Sobre o livro</a></div></article></div><aside class="book-collective"><div><p class="eyebrow">Participação em coletânea · 2025</p><h3>Brasiliê</h3><p>Um conto de Thiago Prado na Coletânea Nacional de Literatura da Editora Articule.</p></div><a class="textlink" href="livros/brasilie/index.html">Sobre a coletânea</a></aside>
+</section>
+
+<section class="bio shell section" id="artista" aria-labelledby="artista-titulo">
+ <figure class="bio-photo reveal"><img src="media/skandinavia-0.webp" alt="Travessias, fotografia da série Check-in Skandinavia" loading="lazy"><figcaption>Travessias · Fotografia de Thiago Prado</figcaption></figure>
+ <div class="reveal"><p class="eyebrow">Sobre o artista</p><h2 id="artista-titulo">O que fica<br><i>à margem</i></h2><p>Carioca, Thiago Prado começou a pintar em 2004 com Nisete Sampaio e depois foi seu assistente. Formou-se em Comunicação Social e estudou cinema em São Paulo.</p><p>A pintura, a fotografia, a arte digital, o cinema e a escrita são modos de investigar o que a cidade e seus habitantes deixam para trás: marcas, imagens em circulação e objetos fora de uso.</p><div class="bio-links"><a class="textlink" href="artista/index.html">Textos sobre o artista</a><a class="textlink" href="trajetoria/index.html">Currículo e exposições</a></div></div>
+</section>
+<section class="timeline shell" aria-labelledby="trajetoria"><div class="section-head reveal"><div><p class="eyebrow">Trajetória</p><h2 id="trajetoria">Exposições individuais</h2></div><p>Uma seleção do currículo do artista, com passagens pelo Rio de Janeiro e por São Paulo.</p></div><ol id="exposicoes" aria-label="Exposições individuais selecionadas"></ol><a class="textlink" href="trajetoria/index.html">Ver currículo completo</a></section></main>
+<footer id="contato">
+ <div class="shell"><div class="footer-head"><div><p class="eyebrow">Contato</p><h2>Thiago Prado</h2></div><a class="textlink" href="#topo">Voltar ao início</a></div>
+ <div class="footer-links"><a href="mailto:th_prado@yahoo.com.br">E-mail</a><a href="https://www.instagram.com/iamthiagoprado/">Instagram</a><a href="loja/index.html">Loja do artista</a><a href="contato/index.html">Contato e visitas</a></div>
+ <small>Obras, fotografias e materiais de divulgação: acervo de Thiago Prado.</small></div>
+</footer>
+<dialog id="view" aria-labelledby="view-title">
+ <div class="modal-top"><p id="view-type" class="eyebrow"></p><button type="button" class="textlink" id="close-view">Fechar</button></div>
+ <div id="view-media"></div>
+ <div class="modal-bottom"><div><h2 id="view-title"></h2><a id="view-source" class="textlink">Ver página no portfólio</a></div><div class="modal-controls"><button type="button" id="view-prev" class="textlink">Anterior</button><button type="button" id="view-next" class="textlink">Próxima</button></div></div>
+</dialog>
+</body></html>
